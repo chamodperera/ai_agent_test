@@ -1,0 +1,8 @@
+[package]
+org = "chamod_perera"
+name = "ai_agent_test"
+version = "0.1.0"
+title = "AI agent test"
+
+[build-options]
+sticky = true
