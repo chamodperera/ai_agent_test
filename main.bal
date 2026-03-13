@@ -1,7 +1,11 @@
 import ballerina/ai;
 import ballerina/http;
 
-listener ai:Listener math_tutorListener = new (listenOn = check http:getDefaultListener());
+configurable int servicePort = 9090;
+configurable string serviceHost = "0.0.0.0";
+
+listener http:Listener httpListener = new (servicePort, host = serviceHost);
+listener ai:Listener math_tutorListener = new (listenOn = httpListener);
 
 service /math_tutor on math_tutorListener {
     private final ai:Agent math_tutorAgent;
