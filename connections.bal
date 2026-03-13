@@ -1,3 +1,3 @@
 import ballerina/ai;
 
-final ai:Wso2ModelProvider math_tutorModel = check ai:getDefaultModelProvider();
+final ai:Wso2ModelProvider aiWso2modelprovider = check ai:getDefaultModelProvider();

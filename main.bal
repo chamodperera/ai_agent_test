@@ -22,7 +22,7 @@ service /math_tutor on math_tutorListener {
    - Use \[ ... \] for display math expressions (equations on their own line)
    - Use proper LaTeX commands for fractions (\frac{}{}), square roots (\sqrt{}), exponents (^), subscripts (_), etc.
    - Example: "The quadratic formula is \( x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a} \)"`
-            }, model = math_tutorModel, tools = []
+            }, model = aiWso2modelprovider, tools = []
         );
     }
 
